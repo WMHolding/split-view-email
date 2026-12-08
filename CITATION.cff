@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "Split-view email"
+type: software
+authors:
+  - name: WMHolding
+repository-code: https://github.com/WMHolding/split-view-email
+license: Apache-2.0
